@@ -1,0 +1,24 @@
+/* Qubo Sans V3.1 — Original Geometric Squircle Typeface (SIL OFL 1.1) */
+
+@font-face {
+  font-family: 'Qubo Sans';
+  src: url('../fonts/woff2/QuboSans-Regular.woff2') format('woff2'),
+       url('../fonts/ttf/QuboSans-Regular.ttf') format('truetype');
+  font-weight: 400 550;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Qubo Sans';
+  src: url('../fonts/woff2/QuboSans-Bold.woff2') format('woff2'),
+       url('../fonts/ttf/QuboSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-qubo {
+  font-family: 'Qubo Sans', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif;
+  font-kerning: normal;
+}
