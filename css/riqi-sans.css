@@ -1,0 +1,18 @@
+/* RiQi Sans v1.6.0 — Concentric Monolithic Squircle + Optical GPOS Kerning */
+@font-face {
+  font-family: "RiQi Sans";
+  src: url("../fonts/woff2/RiQiSans-Regular.woff2") format("woff2"),
+       url("../fonts/ttf/RiQiSans-Regular.ttf") format("truetype");
+  font-weight: 550;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "RiQi Sans";
+  src: url("../fonts/woff2/RiQiSans-Bold.woff2") format("woff2"),
+       url("../fonts/ttf/RiQiSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
