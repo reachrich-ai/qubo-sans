@@ -1,61 +1,38 @@
-# Qubo Sans
+# RiQi Sans
 
-An original, copyright-safe geometric squircle sans-serif typeface (**Regular 550** & **Bold 700**) built from scratch with pure mathematical superellipse geometry. Designed for brand wordmarks, fintech/quant terminals, and crisp numeric UI displays.
+RiQi Sans is a geometric, Latin-first typeface with concentric rounded corners. Version 1.6.0 includes static Regular (550) and Bold (700) faces in TTF and WOFF2.
 
-![Qubo Sans V3.1 Specimen](./assets/QuboSans_V3.1_Final_Specimen.png)
+![RiQi Sans app splash mockup](assets/RiQiSans_V1.6_Mockup_Preview.png)
 
-## Highlights (V3.1)
+- 97 glyphs per face, with 96 mapped characters.
+- Equal-width digits for financial tables and 200 kerning pairs per face, available through OpenType GPOS and a legacy kern table.
+- SVG wordmark examples for RiQi, RIQI.AI and ReachRich.
 
-- **Squircle Architecture ("又圆又方正")**: Continuous superellipse curvature paired with wide, architectural proportions and a structured low-waist `R`.
-- **Optical-Safe Open Letters + Solid Digits**: Unified breathing-gap openings across all 15 enclosed letters (`A B D O P Q R`, `a b d e g o p q`) paired with **100% solid digits (`0–9`)** for effortless letter-vs-number separation.
-- **Unmistakable Character Distinction**:
-  - `D` (crisp flat vertical spine + sweeping dome + bottom-left gap) vs `O` (symmetric squircle + bottom-center gap) vs `0` (solid narrower squircle + centered dot)
-  - `I` (horizontal serifs) vs `l` (rounded-square bottom-right hook) vs `1` (crisp top flag)
-  - `Q` (pure outer bottom-right tail that never intrudes into the inner counter)
-- **Tabular Figures (`0–9`) & Aligned `+/-`**: All digits lock strictly to `750u` (Regular) / `780u` (Bold) advance width, and `+` / `-` share identical width so live financial quotes and percentage columns never jitter.
-- **99 Native Kerning Pairs & 97 Glyphs**: Covers `A–Z`, `a–z`, `0–9`, standard punctuation, plus `¥ € $ % & @ # * [ ] { } < > | ~ — ·`.
-- **Ultra-Lightweight Web Ready**: WOFF2 files are ~11 KB per weight.
+![RiQi Sans specimen](assets/RiQiSans_V1.6_Specimen.png)
 
-## Repository Structure
+## Use
 
-```text
-qubo-sans/
-├── assets/
-│   └── QuboSans_V3.1_Final_Specimen.png
-├── css/
-│   └── qubo-sans.css
-├── fonts/
-│   ├── ttf/
-│   │   ├── QuboSans-Regular.ttf
-│   │   └── QuboSans-Bold.ttf
-│   └── woff2/
-│       ├── QuboSans-Regular.woff2
-│       └── QuboSans-Bold.woff2
-├── LICENSE
-├── README.md
-└── publish.sh
+Install the two files in `fonts/ttf/` for desktop use. For a website, copy `css/` and `fonts/` together to preserve the relative paths, then load `css/riqi-sans.css`. Use `font-family: "RiQi Sans", sans-serif` and request weight `550` or `700`. Use a fallback for scripts outside the font's character coverage.
+
+## Edit and build
+
+The editable TrueType XML masters in `source/` were recovered from the supplied v1.6.0 TTFs. They contain the glyph outlines, character mapping, spacing, kerning and font metadata. The original procedural generator was not included in the release archive.
+
+```sh
+python3 -m pip install -r requirements-build.txt
+python3 scripts/build.py
+python3 scripts/build.py --check
 ```
 
-## Quick Start (Web)
-
-Copy `fonts/` and `css/qubo-sans.css` into your project and import the stylesheet:
-
-```html
-<link rel="stylesheet" href="./css/qubo-sans.css" />
-```
-
-```css
-.brand-heading {
-  font-family: 'Qubo Sans', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
-  font-weight: 700;
-  font-kerning: normal;
-}
-```
-
-## Quick Start (Desktop)
-
-Install both files in `fonts/ttf/` (`QuboSans-Regular.ttf` and `QuboSans-Bold.ttf`). Both weights share the unified family name **Qubo Sans** with standard OS/2 & macStyle flags.
+The pinned build dependencies reproduce the checked-in TTF and WOFF2 files from the editable masters.
 
 ## License
 
-Released under the **SIL Open Font License 1.1** (`LICENSE`). Free for personal and commercial use, web embedding, and redistribution.
+The font software, including the editable masters, build script and documentation, is distributed under the [SIL Open Font License 1.1](LICENSE), with the Reserved Font Name **RiQi Sans**. See [release provenance](COMPLIANCE.md) for details.
+
+## Downloads
+
+- [RiQi Sans v1.6.0](https://github.com/reachrich-ai/riqi-sans/releases/tag/v1.6.0) contains the current font family, editable TTX masters, and the reproducible build.
+- [RiQi Sans Legacy v3.1.0](https://github.com/reachrich-ai/riqi-sans/releases/tag/v3.1.0) contains the earlier family under its new `RiQi Sans Legacy` name. The original `v3.1.0` Git tag, Qubo Sans paths, and old download links are retained for compatibility. Their copyright notice is preserved in [LICENSE-LEGACY](LICENSE-LEGACY).
+
+Current SVG examples are in [assets](assets).
